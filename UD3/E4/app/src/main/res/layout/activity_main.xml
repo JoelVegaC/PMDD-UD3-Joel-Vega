@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:fitsSystemWindows="true">
+<LinearLayout
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="16dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Grabadora de notas de voz" android:textAppearance="?attr/textAppearanceHeadline6" />
+    <TextView android:id="@+id/txtEstado" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Pulsa Grabar para empezar" android:paddingTop="8dp" />
+    <TextView android:id="@+id/txtTiempo" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="00:00" android:textSize="36sp" android:gravity="center" android:padding="16dp" />
+    <TextView android:id="@+id/txtNivel" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Nivel de sonido" android:paddingTop="8dp" />
+    <ProgressBar android:id="@+id/barraNivel" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="24dp" android:max="32767" />
+    <Button android:id="@+id/btnGrabar" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Grabar"  />
+    <Button android:id="@+id/btnParar" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Parar" android:enabled="false" />
+    <TextView android:id="@+id/txtNota" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Todavía no hay notas" android:paddingTop="8dp" />
+    <Button android:id="@+id/btnEscuchar" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Escuchar última nota" android:enabled="false" />
+</LinearLayout>
+</ScrollView>

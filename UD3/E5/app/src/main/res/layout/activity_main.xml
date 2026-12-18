@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:fitsSystemWindows="true">
+<LinearLayout
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="16dp">
+    <ImageView android:id="@+id/img" android:layout_width="match_parent" android:layout_height="240dp" android:scaleType="fitCenter" android:background="#F3E6DA" android:contentDescription="@string/desc_imagen" />
+    <TextView android:id="@+id/txtInfo" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:paddingTop="8dp" />
+    <Button android:id="@+id/btnElegir" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Elegir foto"  />
+    <androidx.appcompat.widget.SwitchCompat android:id="@+id/swGris" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Escala de grises" />
+    <TextView android:id="@+id/txtBrillo" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Brillo: 0" android:paddingTop="8dp" />
+    <SeekBar android:id="@+id/seekBrillo" android:layout_width="match_parent" android:layout_height="48dp" android:max="200" android:progress="100" />
+    <TextView android:id="@+id/txtContraste" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Contraste: 1.0x" android:paddingTop="8dp" />
+    <SeekBar android:id="@+id/seekContraste" android:layout_width="match_parent" android:layout_height="48dp" android:max="20" android:progress="10" />
+    <Button android:id="@+id/btnRotar" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Rotar 90°"  />
+    <Button android:id="@+id/btnOriginal" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Restablecer imagen"  />
+    <TextView android:id="@+id/txtCalidad" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Calidad de exportación: 80%" android:paddingTop="8dp" />
+    <SeekBar android:id="@+id/seekCalidad" android:layout_width="match_parent" android:layout_height="48dp" android:max="100" android:progress="80" />
+    <Button android:id="@+id/btnExportar" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Comparar y guardar en galería"  />
+    <TextView android:id="@+id/txtExportacion" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:paddingTop="8dp" />
+</LinearLayout>
+</ScrollView>
