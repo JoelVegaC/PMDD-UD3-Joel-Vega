@@ -1,15 +1,17 @@
-# E5 · Editor de fotos
+# E5 - Editor de fotos
 
-## Niveles implementados (pendientes de comprobar)
-- Nivel 1: selector de fotos del sistema, carga con inSampleSize y lado mayor inferior a 1080 px, interruptor de escala de grises.
-- Nivel 2: barras de brillo y contraste y rotación de 90 grados.
-- Reto: comparación de JPEG, PNG y WebP a distintas calidades, con tiempo y tamaño, y guardado mediante MediaStore en Pictures/UD3.
+## Niveles realizados
+
+- Nivel 1: elegimos una foto de la galería y reducimos su tamaño al cargarla para que el lado mayor sea menor de 1080 píxeles. Añadimos un interruptor para ponerla en blanco y negro.
+- Nivel 2: usamos dos barras para cambiar el brillo y el contraste y un botón para girar la imagen 90 grados.
+- Reto: comparamos los formatos JPEG, PNG y WebP y guardamos las imágenes en la galería, dentro de Pictures/UD3.
 
 ## Comparación de formatos
-Pulsamos «Comparar y guardar en galería» con la misma imagen. La app muestra los KB y los ms reales para rellenar esta tabla. PNG no pierde calidad y su parámetro de calidad no cambia la compresión. Los resultados dependen de la imagen y del dispositivo.
+
+Comparamos el tamaño y el tiempo que tarda en comprimirse la misma imagen con distintas calidades. Los resultados se muestran al pulsar el botón de comparar y guardar.
 
 | Formato | Calidad | Tamaño (KB) | Tiempo (ms) |
-|---|---:|---:|---:|
+| --- | --- | --- | --- |
 | JPEG | 50 | Pendiente | Pendiente |
 | JPEG | 80 | Pendiente | Pendiente |
 | JPEG | 100 | Pendiente | Pendiente |
@@ -18,15 +20,8 @@ Pulsamos «Comparar y guardar en galería» con la misma imagen. La app muestra 
 | WebP | 80 | Pendiente | Pendiente |
 | WebP | 100 | Pendiente | Pendiente |
 
-Para una galería de fotos usaría JPEG o WebP porque normalmente ocupan menos que PNG. Para un icono con transparencia usaría PNG porque conserva el canal alfa y no pierde calidad. WebP también admite transparencia.
-
-## Prueba
-Elegir una foto grande y mirar `tag:P5` en Logcat para ver inSampleSize y dimensiones. Activar y desactivar gris, mover ambas barras, girar y exportar. Abrir la galería y comprobar los archivos en Pictures/UD3. En Android 9 o anterior se pide permiso para guardar.
+Para una galería de fotos usaríamos JPEG porque suele ocupar menos espacio que PNG y mantiene una buena calidad. Para un icono con transparencia usaríamos PNG porque conserva la transparencia y no pierde calidad al comprimir.
 
 ## Captura
-Pendiente: añadir una captura real de la app y completar la tabla con sus mediciones.
 
-Referencia: https://developer.android.com/training/data-storage/shared/media
-
-## Abrir el proyecto
-File → Open: seleccionar esta carpeta. Usar Gradle JDK 17 (también sirve 21) y Android SDK 35.
+![Editor de fotos](../Captura/Capturaej5.png)

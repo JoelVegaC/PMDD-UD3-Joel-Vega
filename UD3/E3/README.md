@@ -1,24 +1,17 @@
-# E3 · Reproductor de vídeo
+# E3 - Reproductor de vídeo
 
-## Niveles implementados (pendientes de comprobar)
-- Nivel 1: PlayerView con reproducción automática de video_prueba.mp4.
-- Nivel 2: vídeo local y vídeo en red, botones Anterior/Siguiente y estados en español.
-- Reto: subtítulos VTT en el vídeo local, aviso de error con Reintentar y posición guardada al girar.
+## Niveles realizados
 
-## Secuencia de estados
-La secuencia esperada es BUFFERING (Cargando…) → READY (Listo) → ENDED (Terminado). IDLE significa que el reproductor está sin preparar. Al cambiar de vídeo o si falta conexión puede volver a BUFFERING. Como hay dos vídeos, ENDED llega al terminar el último.
+- Nivel 1: usamos PlayerView y ExoPlayer para reproducir automáticamente un vídeo local al abrir la aplicación.
+- Nivel 2: añadimos un vídeo local y otro de Internet, los botones Anterior y Siguiente y un texto que muestra el estado del reproductor.
+- Reto: ponemos subtítulos en el vídeo local, mostramos un mensaje si ocurre un error y permitimos reintentar la reproducción. Guardamos la posición al girar el móvil.
 
-Pendiente: comprobar y anotar la secuencia real de Logcat con el filtro `tag:P3`.
+## Estados del reproductor
 
-## Prueba
-Abrir la app y comprobar el vídeo local y sus subtítulos. Cambiar al vídeo de red; desconectar Internet y volver a cargarlo para comprobar Reintentar. Girar la pantalla a mitad de vídeo.
+En Logcat usamos la etiqueta P3 para ver los estados del reproductor. La secuencia esperada al reproducir hasta el final de la lista es Cargando... → Listo → Terminado.
 
-El enlace del vídeo remoto es el mismo de la demo; necesita Internet y depende del servidor externo.
+Secuencia observada en Logcat: pendiente de comprobar y anotar.
 
 ## Captura
-Pendiente: añadir una captura real de la app funcionando.
 
-Referencia: https://developer.android.com/media/media3/exoplayer/media-items
-
-## Abrir el proyecto
-File → Open: seleccionar esta carpeta. Usar Gradle JDK 17 (también sirve 21) y Android SDK 35.
+![Reproductor de vídeo](../Captura/Capturaej3.png)

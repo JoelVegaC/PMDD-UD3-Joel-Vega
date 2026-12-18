@@ -1,20 +1,15 @@
-# E1 · Botonera de sonidos
+# E1 - Botonera de sonidos
 
-## Niveles implementados (pendientes de comprobar en el emulador)
-- Nivel 1: tres botones de 80 dp y un SoundPool que permite solapar efectos.
-- Nivel 2: música en bucle, Play/Pausa y volumen 0–100.
-- Reto: velocidad de 0,5x a 2,0x, silencio y liberación de recursos en onStop.
+## Niveles realizados
 
-## ¿Qué hace setMaxStreams()?
-Indica cuántos sonidos del mismo SoundPool pueden reproducirse a la vez. Usamos 4 para que los efectos se puedan solapar. Si se alcanza el límite, SoundPool puede parar un sonido según su prioridad y antigüedad para reproducir otro.
+- Nivel 1: usamos tres botones grandes para reproducir distintos sonidos con SoundPool. Podemos reproducir varios efectos a la vez.
+- Nivel 2: añadimos música de fondo en bucle con MediaPlayer, un botón de Play/Pausa y una barra de volumen del 0 al 100.
+- Reto: podemos cambiar la velocidad de los efectos entre 0,5x y 2x y activar el silencio. Creamos los reproductores en onStart() y los liberamos en onStop().
 
-## Prueba
-Pulsar varios efectos seguidos, cambiar su velocidad, reproducir música, ajustar el volumen y activar Silencio. Salir de la app y volver para comprobar que se crean otra vez los recursos.
+## ¿Para qué sirve setMaxStreams()?
+
+Sirve para indicar cuántos sonidos se pueden reproducir a la vez con SoundPool. En nuestro caso usamos setMaxStreams(4), por lo que podemos reproducir hasta cuatro efectos al mismo tiempo.
 
 ## Captura
-Pendiente: añadir una captura real de la app funcionando.
 
-Referencia: https://developer.android.com/reference/android/media/SoundPool
-
-## Abrir el proyecto
-File → Open: seleccionar esta carpeta. Usar Gradle JDK 17 (también sirve 21) y Android SDK 35.
+![Botonera de sonidos](../Captura/Capturaej1.png)
